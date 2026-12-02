@@ -20,5 +20,11 @@
    "until": "2027-01-31"
   }
  ],
- "latest": {}
+ "latest": {
+  "phone": {
+   "version": "1.9.11",
+   "code": 37,
+   "url": "https://chat.whatsapp.com/CxOoVz4kTUiKUW8SSJ3AJs"
+  }
+ }
 }
