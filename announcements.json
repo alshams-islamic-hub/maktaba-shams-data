@@ -1,6 +1,25 @@
 {
  "announcements": [
   {
+   "id": "2026-12-08-1",
+   "date": "2026-12-08",
+   "apps": [
+    "phone"
+   ],
+   "title": {
+    "ur": "نیا اپ ڈیٹ 1.9.30 دستیاب ہے",
+    "en": "Update 1.9.30 is available",
+    "ar": "التحديث 1.9.30 متاح"
+   },
+   "body": {
+    "ur": "نیا اردو فونٹ (نوری نستعلیق)، کتاب کے اندر تلاش کی درستی، اور صرف عنوانات والی کتابوں کی مکمل PDF۔ پلے اسٹور سے اپ ڈیٹ کریں۔",
+    "en": "New Urdu font (Noori Nastaliq), a fixed search box inside books, and full scanned PDFs for heading-only books. Update from the Play Store.",
+    "ar": "خط أردي جديد (نوري نستعليق)، إصلاح مربع البحث داخل الكتاب، وملفات PDF كاملة للكتب التي تحتوي على العناوين فقط. حدِّث من متجر Play."
+   },
+   "url": "https://play.google.com/store/apps/details?id=com.alshams.islamichub",
+   "until": "2026-12-22"
+  },
+  {
    "id": "2026-12-02-1",
    "date": "2026-12-02",
    "apps": [
