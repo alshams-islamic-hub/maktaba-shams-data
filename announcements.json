@@ -1,6 +1,25 @@
 {
  "announcements": [
   {
+   "id": "2026-12-22-1",
+   "date": "2026-12-22",
+   "apps": [
+    "phone"
+   ],
+   "title": {
+    "ur": "نیا اپ ڈیٹ 1.9.54 دستیاب ہے",
+    "en": "Update 1.9.54 is available",
+    "ar": "التحديث 1.9.54 متاح"
+   },
+   "body": {
+    "ur": "نیا حصہ مساجد: اپنے شہر کی مساجد علاقہ وار، نقشے کا لنک اور جماعت کے اوقات۔ نیا ہوم پیج اور نیا لوگو، اور 178 مزید کتابیں PDF میں۔ پلے اسٹور سے اپ ڈیٹ کریں۔",
+    "en": "New Masajid section: mosques of your city by area, with a map link and jamaat times. New home page and logo, and 178 more books as PDF. Update from the Play Store.",
+    "ar": "قسم جديد للمساجد: مساجد مدينتك حسب المنطقة مع رابط الخريطة وأوقات الجماعة. صفحة رئيسية وشعار جديدان، و178 كتابًا إضافيًا بصيغة PDF. حدِّث من متجر Play."
+   },
+   "url": "https://play.google.com/store/apps/details?id=com.alshams.islamichub",
+   "until": "2027-01-05"
+  },
+  {
    "id": "2026-12-08-1",
    "date": "2026-12-08",
    "apps": [
