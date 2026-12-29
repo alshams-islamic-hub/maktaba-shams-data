@@ -1,6 +1,25 @@
 {
  "announcements": [
   {
+   "id": "2026-12-29-2",
+   "date": "2026-12-29",
+   "apps": [
+    "phone"
+   ],
+   "title": {
+    "ur": "نیا اپ ڈیٹ 1.9.65 دستیاب ہے",
+    "en": "Update 1.9.65 is available",
+    "ar": "التحديث 1.9.65 متاح"
+   },
+   "body": {
+    "ur": "نیا سکینر: کتاب کے صفحوں کی تصویر لیں، کاٹیں اور PDF بنائیں، سب فون پر۔ AI معاون: سوال کا مختصر جواب صرف ہماری کتابوں سے، ہر بات کے صفحے کے ساتھ (اپنی مفت Google AI چابی سے)۔ عربی کتب: ہر موضوع کی سب کتابیں ایک ساتھ ڈاؤن لوڈ کریں (فون پر ‹ عربی کتب ڈاؤن لوڈ کریں)۔ تفاسیر اور کتبِ حدیث کے مزید 4,500 صفحات میں املا کی درستی۔ پلے اسٹور سے اپ ڈیٹ کریں۔",
+    "en": "New scanner: photograph book pages, crop them and make PDFs, all on your phone. AI assistant: short answers only from our books, with the page of each point (with your own free Google AI key). Arabic books: download all the books of a subject at once (On phone > Download Arabic books). Spelling fixes on 4,500 more pages of tafsirs and hadith books. Update from the Play Store.",
+    "ar": "ماسح ضوئي جديد: صوّر صفحات الكتب وقصّها واصنع منها PDF، كل ذلك على هاتفك. المساعد الذكي: أجوبة قصيرة من كتبنا فقط مع صفحة كل نقطة (بمفتاح Google AI المجاني الخاص بك). الكتب العربية: نزّل كل كتب الموضوع دفعة واحدة (على الهاتف > تنزيل الكتب العربية). تصحيحات إملائية في 4,500 صفحة أخرى من التفاسير وكتب الحديث. حدِّث من متجر Play."
+   },
+   "url": "https://play.google.com/store/apps/details?id=com.alshams.islamichub",
+   "until": "2027-01-12"
+  },
+  {
    "id": "2026-12-29-1",
    "date": "2026-12-29",
    "apps": [
