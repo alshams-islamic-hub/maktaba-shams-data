@@ -20,25 +20,6 @@
    "until": "2027-01-12"
   },
   {
-   "id": "2026-12-29-1",
-   "date": "2026-12-29",
-   "apps": [
-    "phone"
-   ],
-   "title": {
-    "ur": "نیا اپ ڈیٹ 1.9.62 دستیاب ہے",
-    "en": "Update 1.9.62 is available",
-    "ar": "التحديث 1.9.62 متاح"
-   },
-   "body": {
-    "ur": "نیا ڈیزائن: ہر خانے پر اسلامی نقش و نگار۔ 13 سطری قرآن HD میں اور فوکس ریڈنگ۔ تفسیر میں آیت کا بک مارک اور آیت نمبر پر جائیں۔ نصر الباری اب متن (text) میں بھی، اور قرآن کے ترجموں، تفاسیر اور کتبِ حدیث میں املا کی درستی۔ پلے اسٹور سے اپ ڈیٹ کریں۔",
-    "en": "New design with Islamic ornaments on every box. 13-line Quran in HD and focus reading. Tafsir: bookmark an ayah or go to any ayah number. Nasr al-Bari now as text too, and spelling fixes in Quran translations, tafsirs and hadith books. Update from the Play Store.",
-    "ar": "تصميم جديد بزخارف إسلامية على كل مربع. مصحف 13 سطرًا بدقة عالية وقراءة مركّزة. في التفسير: علامة على الآية أو الانتقال إلى أي رقم آية. نصر الباري الآن نصًّا أيضًا، وتصحيحات إملائية في تراجم القرآن والتفاسير وكتب الحديث. حدِّث من متجر Play."
-   },
-   "url": "https://play.google.com/store/apps/details?id=com.alshams.islamichub",
-   "until": "2027-01-12"
-  },
-  {
    "id": "2026-12-08-1",
    "date": "2026-12-08",
    "apps": [
