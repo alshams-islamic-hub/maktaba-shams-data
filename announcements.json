@@ -1,6 +1,25 @@
 {
  "announcements": [
   {
+   "id": "2026-12-30-1",
+   "date": "2026-12-30",
+   "apps": [
+    "phone"
+   ],
+   "title": {
+    "ur": "نیا اپ ڈیٹ 1.9.66 دستیاب ہے",
+    "en": "Update 1.9.66 is available",
+    "ar": "التحديث 1.9.66 متاح"
+   },
+   "body": {
+    "ur": "رمضان کا صفحہ: سحری اور افطار کا وقت، 30 پاروں کا ختم اور افطار کی دعا۔ اسلامی دن: جمعہ اور نفلی روزوں کی یاد دہانی، رمضان اور عید کی مبارک باد (یاد دہانیاں میں بند کر سکتے ہیں)۔ آیت، سنت یا دعا تصویر بنا کر یا سیدھا واٹس ایپ پر بھیجیں۔ سکینر: صفحے پہلے سے سیاہ و سفید، اور دستی سیٹنگ کا بٹن۔ پلے اسٹور سے اپ ڈیٹ کریں۔",
+    "en": "Ramadan page: sehri and iftar times, a 30-parah khatam and the iftar dua. Islamic days: Jumu'ah and fasting reminders, Ramadan and Eid greetings (can be switched off in Reminders). Share the ayah, sunnah or dua as a picture or straight to WhatsApp. Scanner: black-and-white pages by default and a Manual button. Update from the Play Store.",
+    "ar": "صفحة رمضان: أوقات السحور والإفطار، وختم 30 جزءًا، ودعاء الإفطار. الأيام الإسلامية: تذكير بالجمعة والصيام، وتهنئة رمضان والعيد (يمكن إيقافها من التذكيرات). شارك الآية أو السنة أو الدعاء صورةً أو مباشرة على واتساب. الماسح: الصفحات بالأبيض والأسود افتراضيًا وزر للضبط اليدوي. حدِّث من متجر Play."
+   },
+   "url": "https://play.google.com/store/apps/details?id=com.alshams.islamichub",
+   "until": "2027-01-13"
+  },
+  {
    "id": "2026-12-29-2",
    "date": "2026-12-29",
    "apps": [
