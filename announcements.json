@@ -1,6 +1,25 @@
 {
  "announcements": [
   {
+   "id": "2027-01-01-1",
+   "date": "2027-01-01",
+   "apps": [
+    "phone"
+   ],
+   "title": {
+    "ur": "نیا اپ ڈیٹ 1.9.69 دستیاب ہے",
+    "en": "Update 1.9.69 is available",
+    "ar": "التحديث 1.9.69 متاح"
+   },
+   "body": {
+    "ur": "نیا حصہ اسلامک کیلکولیشنز: آج کے سونے چاندی کے ریٹ کے ساتھ زکوٰۃ، فطرہ، قربانی، قضا نمازیں، مہر، عشر اور عدت کا حساب۔ AI سے پوچھیں: کوئی عبارت چن کر اپنی AI ایپ کو تیار سوال بھیجیں۔ تلاوت کی مشق، حوالوں کے ساتھ 376 اذکار، اور پہلی بار کھولنے پر آسان سیٹنگ اور طریقہ بتانے والا ٹور۔ پلے اسٹور سے اپ ڈیٹ کریں۔",
+    "en": "New Islamic Calculations: zakat with today's gold and silver rate, fitrana, qurbani, missed prayers, mahr, ushr and iddat. Ask AI: select any passage and send a ready question to your own AI app. Recitation practice, 376 adhkar with sources, and a welcome setup with a how-to tour. Update from the Play Store.",
+    "ar": "قسم جديد للحسابات الإسلامية: الزكاة بسعر الذهب والفضة اليوم، وزكاة الفطر، والأضحية، والصلوات الفائتة، والمهر، والعشر، والعدة. اسأل الذكاء الاصطناعي: اختر أي نص وأرسل سؤالًا جاهزًا إلى تطبيق الذكاء الاصطناعي لديك. تدريب على التلاوة، و376 ذكرًا مع مصادرها، وإعداد أولي مع جولة تعريفية. حدِّث من متجر Play."
+   },
+   "url": "https://play.google.com/store/apps/details?id=com.alshams.islamichub",
+   "until": "2027-01-15"
+  },
+  {
    "id": "2026-12-30-1",
    "date": "2026-12-30",
    "apps": [
