@@ -1,6 +1,25 @@
 {
  "announcements": [
   {
+   "id": "2027-01-02-1",
+   "date": "2027-01-02",
+   "apps": [
+    "phone"
+   ],
+   "title": {
+    "ur": "نیا اپ ڈیٹ 1.9.73 دستیاب ہے",
+    "en": "Update 1.9.73 is available",
+    "ar": "التحديث 1.9.73 متاح"
+   },
+   "body": {
+    "ur": "نیا حصہ ڈرائیونگ موڈ: 3 سوالوں کے بعد گاڑی چلاتے ہوئے سننے کی فہرست خود بن جاتی ہے؛ قاری، تفسیر، حدیث کی کتاب یا بیانات خود چنیں۔ جمعہ اور دوسرے موقعوں کے کارڈ اب حدیث عربی میں ترجمے کے ساتھ دکھاتے ہیں اور تصویر کی صورت میں شیئر ہوتے ہیں۔ اسلامک کیلکولیشنز میں واضح نوٹس اور پوری ایپ کی جانچ سے بہت سی درستیاں۔ پلے اسٹور سے اپ ڈیٹ کریں۔",
+    "en": "New Driving mode: answer 3 questions and a listening list is made for the drive; choose the reciter, tafsir, hadith book or talks. Friday and other reminder cards now show the hadith in Arabic with its meaning and share as a framed picture. Clearer notes in Islamic Calculations and many fixes from a full app check. Update from the Play Store.",
+    "ar": "قسم جديد لوضع القيادة: أجب عن 3 أسئلة فتُعدّ قائمة استماع للطريق، واختر القارئ أو التفسير أو كتاب الحديث أو الدروس. بطاقات الجمعة والمناسبات الأخرى تعرض الآن الحديث بالعربية مع معناه، وتُشارك كصورة بإطار. ملاحظات أوضح في الحسابات الإسلامية وإصلاحات كثيرة بعد فحص كامل للتطبيق. حدِّث من متجر Play."
+   },
+   "url": "https://play.google.com/store/apps/details?id=com.alshams.islamichub",
+   "until": "2027-01-20"
+  },
+  {
    "id": "2027-01-01-1",
    "date": "2027-01-01",
    "apps": [
